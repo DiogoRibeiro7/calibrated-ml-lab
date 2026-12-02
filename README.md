@@ -43,7 +43,6 @@ The goal is not to make every model look confident. The goal is to make uncertai
 calibrated-ml-lab/
 ├── README.md
 ├── ROADMAP.md
-├── AGENTS.md
 ├── CITATION.cff
 ├── LICENSE
 ├── pyproject.toml
